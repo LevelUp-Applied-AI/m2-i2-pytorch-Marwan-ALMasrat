@@ -51,7 +51,7 @@ def main():
     """Load data, train HousingModel, and save predictions."""
 
     # ── 1. Load Data ──────────────────────────────────────────────────────────
-    df = pd.read_csv(r'C:\Users\User\PyTorch\m2-i2-pytorch-Marwan-ALMasrat\data\housing.csv')
+    df = pd.read_csv('data/housing.csv')
     print(f"Data shape: {df.shape}")
 
     # ── 2. Separate Features and Target ──────────────────────────────────────
